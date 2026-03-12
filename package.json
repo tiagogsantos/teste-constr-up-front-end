@@ -1,0 +1,21 @@
+{
+  "name": "vue-produtos",
+  "version": "1.0.0",
+  "description": "Front-end Vue.js para CRUD de Produtos - Teste Técnico Constr Up",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "bootstrap": "^5.3.0",
+    "sweetalert2": "^11.10.0",
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}

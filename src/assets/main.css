@@ -1,0 +1,36 @@
+:root {
+  --bs-primary: #0d6efd;
+}
+
+body {
+  background-color: #f8f9fa;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 1px 6px rgba(0,0,0,.08);
+  transition: box-shadow .2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,.12);
+}
+
+.table th {
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: #6c757d;
+  border-top: none;
+}
+
+.badge-brand {
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
