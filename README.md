@@ -13,8 +13,8 @@ Interface web para gerenciamento de produtos. Desenvolvida com **Vue 3**, **Boot
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/vue-produtos.git
-cd vue-produtos
+git clone https://github.com/tiagogsantos/teste-constr-up-front-end.git
+cd teste-constr-up-front-end
 ```
 
 ### 2. Instale as dependências
